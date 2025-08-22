@@ -1,0 +1,522 @@
+id,name,name_en,description,description_en,full_video_url,full_video_image_url,introduction,introduction_en,slug,slug_en,attribute_name,attribute_value
+1,Barbell Bench Press,Barbell Bench Press,,,,,,,barbell-bench-press,barbell-bench-press,TYPE,STRENGTH
+1,Barbell Bench Press,Barbell Bench Press,,,,,,,barbell-bench-press,barbell-bench-press,PRIMARY_MUSCLE,CHEST
+1,Barbell Bench Press,Barbell Bench Press,,,,,,,barbell-bench-press,barbell-bench-press,SECONDARY_MUSCLE,TRICEPS
+1,Barbell Bench Press,Barbell Bench Press,,,,,,,barbell-bench-press,barbell-bench-press,SECONDARY_MUSCLE,SHOULDERS
+1,Barbell Bench Press,Barbell Bench Press,,,,,,,barbell-bench-press,barbell-bench-press,EQUIPMENT,BARBELL
+1,Barbell Bench Press,Barbell Bench Press,,,,,,,barbell-bench-press,barbell-bench-press,EQUIPMENT,BENCH
+1,Barbell Bench Press,Barbell Bench Press,,,,,,,barbell-bench-press,barbell-bench-press,MECHANICS_TYPE,COMPOUND
+2,Dumbbell Bench Press,Dumbbell Bench Press,,,,,,,dumbbell-bench-press,dumbbell-bench-press,TYPE,STRENGTH
+2,Dumbbell Bench Press,Dumbbell Bench Press,,,,,,,dumbbell-bench-press,dumbbell-bench-press,PRIMARY_MUSCLE,CHEST
+2,Dumbbell Bench Press,Dumbbell Bench Press,,,,,,,dumbbell-bench-press,dumbbell-bench-press,SECONDARY_MUSCLE,TRICEPS
+2,Dumbbell Bench Press,Dumbbell Bench Press,,,,,,,dumbbell-bench-press,dumbbell-bench-press,SECONDARY_MUSCLE,SHOULDERS
+2,Dumbbell Bench Press,Dumbbell Bench Press,,,,,,,dumbbell-bench-press,dumbbell-bench-press,EQUIPMENT,DUMBBELL
+2,Dumbbell Bench Press,Dumbbell Bench Press,,,,,,,dumbbell-bench-press,dumbbell-bench-press,EQUIPMENT,BENCH
+2,Dumbbell Bench Press,Dumbbell Bench Press,,,,,,,dumbbell-bench-press,dumbbell-bench-press,MECHANICS_TYPE,COMPOUND
+3,Incline Barbell Bench Press,Incline Barbell Bench Press,,,,,,,incline-barbell-bench-press,incline-barbell-bench-press,TYPE,STRENGTH
+3,Incline Barbell Bench Press,Incline Barbell Bench Press,,,,,,,incline-barbell-bench-press,incline-barbell-bench-press,PRIMARY_MUSCLE,CHEST
+3,Incline Barbell Bench Press,Incline Barbell Bench Press,,,,,,,incline-barbell-bench-press,incline-barbell-bench-press,SECONDARY_MUSCLE,TRICEPS
+3,Incline Barbell Bench Press,Incline Barbell Bench Press,,,,,,,incline-barbell-bench-press,incline-barbell-bench-press,SECONDARY_MUSCLE,SHOULDERS
+3,Incline Barbell Bench Press,Incline Barbell Bench Press,,,,,,,incline-barbell-bench-press,incline-barbell-bench-press,EQUIPMENT,BARBELL
+3,Incline Barbell Bench Press,Incline Barbell Bench Press,,,,,,,incline-barbell-bench-press,incline-barbell-bench-press,EQUIPMENT,BENCH
+3,Incline Barbell Bench Press,Incline Barbell Bench Press,,,,,,,incline-barbell-bench-press,incline-barbell-bench-press,MECHANICS_TYPE,COMPOUND
+4,Incline Dumbbell Press,Incline Dumbbell Press,,,,,,,incline-dumbbell-press,incline-dumbbell-press,TYPE,STRENGTH
+4,Incline Dumbbell Press,Incline Dumbbell Press,,,,,,,incline-dumbbell-press,incline-dumbbell-press,PRIMARY_MUSCLE,CHEST
+4,Incline Dumbbell Press,Incline Dumbbell Press,,,,,,,incline-dumbbell-press,incline-dumbbell-press,SECONDARY_MUSCLE,TRICEPS
+4,Incline Dumbbell Press,Incline Dumbbell Press,,,,,,,incline-dumbbell-press,incline-dumbbell-press,SECONDARY_MUSCLE,SHOULDERS
+4,Incline Dumbbell Press,Incline Dumbbell Press,,,,,,,incline-dumbbell-press,incline-dumbbell-press,EQUIPMENT,DUMBBELL
+4,Incline Dumbbell Press,Incline Dumbbell Press,,,,,,,incline-dumbbell-press,incline-dumbbell-press,EQUIPMENT,BENCH
+4,Incline Dumbbell Press,Incline Dumbbell Press,,,,,,,incline-dumbbell-press,incline-dumbbell-press,MECHANICS_TYPE,COMPOUND
+5,Decline Barbell Bench Press,Decline Barbell Bench Press,,,,,,,decline-barbell-bench-press,decline-barbell-bench-press,TYPE,STRENGTH
+5,Decline Barbell Bench Press,Decline Barbell Bench Press,,,,,,,decline-barbell-bench-press,decline-barbell-bench-press,PRIMARY_MUSCLE,CHEST
+5,Decline Barbell Bench Press,Decline Barbell Bench Press,,,,,,,decline-barbell-bench-press,decline-barbell-bench-press,SECONDARY_MUSCLE,TRICEPS
+5,Decline Barbell Bench Press,Decline Barbell Bench Press,,,,,,,decline-barbell-bench-press,decline-barbell-bench-press,SECONDARY_MUSCLE,SHOULDERS
+5,Decline Barbell Bench Press,Decline Barbell Bench Press,,,,,,,decline-barbell-bench-press,decline-barbell-bench-press,EQUIPMENT,BARBELL
+5,Decline Barbell Bench Press,Decline Barbell Bench Press,,,,,,,decline-barbell-bench-press,decline-barbell-bench-press,EQUIPMENT,BENCH
+5,Decline Barbell Bench Press,Decline Barbell Bench Press,,,,,,,decline-barbell-bench-press,decline-barbell-bench-press,MECHANICS_TYPE,COMPOUND
+6,Decline Dumbbell Press,Decline Dumbbell Press,,,,,,,decline-dumbbell-press,decline-dumbbell-press,TYPE,STRENGTH
+6,Decline Dumbbell Press,Decline Dumbbell Press,,,,,,,decline-dumbbell-press,decline-dumbbell-press,PRIMARY_MUSCLE,CHEST
+6,Decline Dumbbell Press,Decline Dumbbell Press,,,,,,,decline-dumbbell-press,decline-dumbbell-press,SECONDARY_MUSCLE,TRICEPS
+6,Decline Dumbbell Press,Decline Dumbbell Press,,,,,,,decline-dumbbell-press,decline-dumbbell-press,SECONDARY_MUSCLE,SHOULDERS
+6,Decline Dumbbell Press,Decline Dumbbell Press,,,,,,,decline-dumbbell-press,decline-dumbbell-press,EQUIPMENT,DUMBBELL
+6,Decline Dumbbell Press,Decline Dumbbell Press,,,,,,,decline-dumbbell-press,decline-dumbbell-press,EQUIPMENT,BENCH
+6,Decline Dumbbell Press,Decline Dumbbell Press,,,,,,,decline-dumbbell-press,decline-dumbbell-press,MECHANICS_TYPE,COMPOUND
+7,Dumbbell Fly,Dumbbell Fly,,,,,,,dumbbell-fly,dumbbell-fly,TYPE,STRENGTH
+7,Dumbbell Fly,Dumbbell Fly,,,,,,,dumbbell-fly,dumbbell-fly,PRIMARY_MUSCLE,CHEST
+7,Dumbbell Fly,Dumbbell Fly,,,,,,,dumbbell-fly,dumbbell-fly,SECONDARY_MUSCLE,SHOULDERS
+7,Dumbbell Fly,Dumbbell Fly,,,,,,,dumbbell-fly,dumbbell-fly,EQUIPMENT,DUMBBELL
+7,Dumbbell Fly,Dumbbell Fly,,,,,,,dumbbell-fly,dumbbell-fly,EQUIPMENT,BENCH
+7,Dumbbell Fly,Dumbbell Fly,,,,,,,dumbbell-fly,dumbbell-fly,MECHANICS_TYPE,ISOLATION
+8,Cable Fly,Cable Fly,,,,,,,cable-fly,cable-fly,TYPE,STRENGTH
+8,Cable Fly,Cable Fly,,,,,,,cable-fly,cable-fly,PRIMARY_MUSCLE,CHEST
+8,Cable Fly,Cable Fly,,,,,,,cable-fly,cable-fly,SECONDARY_MUSCLE,SHOULDERS
+8,Cable Fly,Cable Fly,,,,,,,cable-fly,cable-fly,EQUIPMENT,CABLE
+8,Cable Fly,Cable Fly,,,,,,,cable-fly,cable-fly,MECHANICS_TYPE,ISOLATION
+9,Push-Up,Push-Up,,,,,,,push-up,push-up,TYPE,CALISTHENIC
+9,Push-Up,Push-Up,,,,,,,push-up,push-up,PRIMARY_MUSCLE,CHEST
+9,Push-Up,Push-Up,,,,,,,push-up,push-up,SECONDARY_MUSCLE,TRICEPS
+9,Push-Up,Push-Up,,,,,,,push-up,push-up,SECONDARY_MUSCLE,SHOULDERS
+9,Push-Up,Push-Up,,,,,,,push-up,push-up,EQUIPMENT,BODY_ONLY
+9,Push-Up,Push-Up,,,,,,,push-up,push-up,MECHANICS_TYPE,COMPOUND
+10,Chest Dip,Chest Dip,,,,,,,chest-dip,chest-dip,TYPE,CALISTHENIC
+10,Chest Dip,Chest Dip,,,,,,,chest-dip,chest-dip,PRIMARY_MUSCLE,CHEST
+10,Chest Dip,Chest Dip,,,,,,,chest-dip,chest-dip,SECONDARY_MUSCLE,TRICEPS
+10,Chest Dip,Chest Dip,,,,,,,chest-dip,chest-dip,SECONDARY_MUSCLE,SHOULDERS
+10,Chest Dip,Chest Dip,,,,,,,chest-dip,chest-dip,EQUIPMENT,BAR
+10,Chest Dip,Chest Dip,,,,,,,chest-dip,chest-dip,MECHANICS_TYPE,COMPOUND
+11,Machine Chest Press,Machine Chest Press,,,,,,,machine-chest-press,machine-chest-press,TYPE,STRENGTH
+11,Machine Chest Press,Machine Chest Press,,,,,,,machine-chest-press,machine-chest-press,PRIMARY_MUSCLE,CHEST
+11,Machine Chest Press,Machine Chest Press,,,,,,,machine-chest-press,machine-chest-press,SECONDARY_MUSCLE,TRICEPS
+11,Machine Chest Press,Machine Chest Press,,,,,,,machine-chest-press,machine-chest-press,SECONDARY_MUSCLE,SHOULDERS
+11,Machine Chest Press,Machine Chest Press,,,,,,,machine-chest-press,machine-chest-press,EQUIPMENT,MACHINE
+11,Machine Chest Press,Machine Chest Press,,,,,,,machine-chest-press,machine-chest-press,MECHANICS_TYPE,COMPOUND
+12,Smith Machine Bench Press,Smith Machine Bench Press,,,,,,,smith-machine-bench-press,smith-machine-bench-press,TYPE,STRENGTH
+12,Smith Machine Bench Press,Smith Machine Bench Press,,,,,,,smith-machine-bench-press,smith-machine-bench-press,PRIMARY_MUSCLE,CHEST
+12,Smith Machine Bench Press,Smith Machine Bench Press,,,,,,,smith-machine-bench-press,smith-machine-bench-press,SECONDARY_MUSCLE,TRICEPS
+12,Smith Machine Bench Press,Smith Machine Bench Press,,,,,,,smith-machine-bench-press,smith-machine-bench-press,SECONDARY_MUSCLE,SHOULDERS
+12,Smith Machine Bench Press,Smith Machine Bench Press,,,,,,,smith-machine-bench-press,smith-machine-bench-press,EQUIPMENT,SMITH_MACHINE
+12,Smith Machine Bench Press,Smith Machine Bench Press,,,,,,,smith-machine-bench-press,smith-machine-bench-press,EQUIPMENT,BENCH
+12,Smith Machine Bench Press,Smith Machine Bench Press,,,,,,,smith-machine-bench-press,smith-machine-bench-press,MECHANICS_TYPE,COMPOUND
+13,Svend Press,Svend Press,,,,,,,svend-press,svend-press,TYPE,STRENGTH
+13,Svend Press,Svend Press,,,,,,,svend-press,svend-press,PRIMARY_MUSCLE,CHEST
+13,Svend Press,Svend Press,,,,,,,svend-press,svend-press,SECONDARY_MUSCLE,SHOULDERS
+13,Svend Press,Svend Press,,,,,,,svend-press,svend-press,EQUIPMENT,WEIGHT_PLATE
+13,Svend Press,Svend Press,,,,,,,svend-press,svend-press,MECHANICS_TYPE,ISOLATION
+14,Barbell Bent-Over Row,Barbell Bent-Over Row,,,,,,,barbell-bent-over-row,barbell-bent-over-row,TYPE,STRENGTH
+14,Barbell Bent-Over Row,Barbell Bent-Over Row,,,,,,,barbell-bent-over-row,barbell-bent-over-row,PRIMARY_MUSCLE,BACK
+14,Barbell Bent-Over Row,Barbell Bent-Over Row,,,,,,,barbell-bent-over-row,barbell-bent-over-row,SECONDARY_MUSCLE,LATS
+14,Barbell Bent-Over Row,Barbell Bent-Over Row,,,,,,,barbell-bent-over-row,barbell-bent-over-row,SECONDARY_MUSCLE,BICEPS
+14,Barbell Bent-Over Row,Barbell Bent-Over Row,,,,,,,barbell-bent-over-row,barbell-bent-over-row,EQUIPMENT,BARBELL
+14,Barbell Bent-Over Row,Barbell Bent-Over Row,,,,,,,barbell-bent-over-row,barbell-bent-over-row,MECHANICS_TYPE,COMPOUND
+15,Dumbbell Row,Dumbbell Row,,,,,,,dumbbell-row,dumbbell-row,TYPE,STRENGTH
+15,Dumbbell Row,Dumbbell Row,,,,,,,dumbbell-row,dumbbell-row,PRIMARY_MUSCLE,BACK
+15,Dumbbell Row,Dumbbell Row,,,,,,,dumbbell-row,dumbbell-row,SECONDARY_MUSCLE,LATS
+15,Dumbbell Row,Dumbbell Row,,,,,,,dumbbell-row,dumbbell-row,SECONDARY_MUSCLE,BICEPS
+15,Dumbbell Row,Dumbbell Row,,,,,,,dumbbell-row,dumbbell-row,EQUIPMENT,DUMBBELL
+15,Dumbbell Row,Dumbbell Row,,,,,,,dumbbell-row,dumbbell-row,EQUIPMENT,BENCH
+15,Dumbbell Row,Dumbbell Row,,,,,,,dumbbell-row,dumbbell-row,MECHANICS_TYPE,COMPOUND
+16,Seated Cable Row,Seated Cable Row,,,,,,,seated-cable-row,seated-cable-row,TYPE,STRENGTH
+16,Seated Cable Row,Seated Cable Row,,,,,,,seated-cable-row,seated-cable-row,PRIMARY_MUSCLE,BACK
+16,Seated Cable Row,Seated Cable Row,,,,,,,seated-cable-row,seated-cable-row,SECONDARY_MUSCLE,LATS
+16,Seated Cable Row,Seated Cable Row,,,,,,,seated-cable-row,seated-cable-row,SECONDARY_MUSCLE,BICEPS
+16,Seated Cable Row,Seated Cable Row,,,,,,,seated-cable-row,seated-cable-row,EQUIPMENT,CABLE
+16,Seated Cable Row,Seated Cable Row,,,,,,,seated-cable-row,seated-cable-row,MECHANICS_TYPE,COMPOUND
+17,Lat Pulldown,Lat Pulldown,,,,,,,lat-pulldown,lat-pulldown,TYPE,STRENGTH
+17,Lat Pulldown,Lat Pulldown,,,,,,,lat-pulldown,lat-pulldown,PRIMARY_MUSCLE,BACK
+17,Lat Pulldown,Lat Pulldown,,,,,,,lat-pulldown,lat-pulldown,SECONDARY_MUSCLE,LATS
+17,Lat Pulldown,Lat Pulldown,,,,,,,lat-pulldown,lat-pulldown,SECONDARY_MUSCLE,BICEPS
+17,Lat Pulldown,Lat Pulldown,,,,,,,lat-pulldown,lat-pulldown,EQUIPMENT,CABLE
+17,Lat Pulldown,Lat Pulldown,,,,,,,lat-pulldown,lat-pulldown,MECHANICS_TYPE,COMPOUND
+18,Pull-Up,Pull-Up,,,,,,,pull-up,pull-up,TYPE,CALISTHENIC
+18,Pull-Up,Pull-Up,,,,,,,pull-up,pull-up,PRIMARY_MUSCLE,BACK
+18,Pull-Up,Pull-Up,,,,,,,pull-up,pull-up,SECONDARY_MUSCLE,LATS
+18,Pull-Up,Pull-Up,,,,,,,pull-up,pull-up,SECONDARY_MUSCLE,BICEPS
+18,Pull-Up,Pull-Up,,,,,,,pull-up,pull-up,EQUIPMENT,PULLUP_BAR
+18,Pull-Up,Pull-Up,,,,,,,pull-up,pull-up,MECHANICS_TYPE,COMPOUND
+19,Chin-Up,Chin-Up,,,,,,,chin-up,chin-up,TYPE,CALISTHENIC
+19,Chin-Up,Chin-Up,,,,,,,chin-up,chin-up,PRIMARY_MUSCLE,BACK
+19,Chin-Up,Chin-Up,,,,,,,chin-up,chin-up,SECONDARY_MUSCLE,LATS
+19,Chin-Up,Chin-Up,,,,,,,chin-up,chin-up,SECONDARY_MUSCLE,BICEPS
+19,Chin-Up,Chin-Up,,,,,,,chin-up,chin-up,EQUIPMENT,PULLUP_BAR
+19,Chin-Up,Chin-Up,,,,,,,chin-up,chin-up,MECHANICS_TYPE,COMPOUND
+20,T-Bar Row,T-Bar Row,,,,,,,t-bar-row,t-bar-row,TYPE,STRENGTH
+20,T-Bar Row,T-Bar Row,,,,,,,t-bar-row,t-bar-row,PRIMARY_MUSCLE,BACK
+20,T-Bar Row,T-Bar Row,,,,,,,t-bar-row,t-bar-row,SECONDARY_MUSCLE,LATS
+20,T-Bar Row,T-Bar Row,,,,,,,t-bar-row,t-bar-row,SECONDARY_MUSCLE,BICEPS
+20,T-Bar Row,T-Bar Row,,,,,,,t-bar-row,t-bar-row,EQUIPMENT,BAR
+20,T-Bar Row,T-Bar Row,,,,,,,t-bar-row,t-bar-row,EQUIPMENT,WEIGHT_PLATE
+20,T-Bar Row,T-Bar Row,,,,,,,t-bar-row,t-bar-row,MECHANICS_TYPE,COMPOUND
+21,Face Pull,Face Pull,,,,,,,face-pull,face-pull,TYPE,STRENGTH
+21,Face Pull,Face Pull,,,,,,,face-pull,face-pull,PRIMARY_MUSCLE,BACK
+21,Face Pull,Face Pull,,,,,,,face-pull,face-pull,SECONDARY_MUSCLE,SHOULDERS
+21,Face Pull,Face Pull,,,,,,,face-pull,face-pull,EQUIPMENT,CABLE
+21,Face Pull,Face Pull,,,,,,,face-pull,face-pull,EQUIPMENT,ROPE
+21,Face Pull,Face Pull,,,,,,,face-pull,face-pull,MECHANICS_TYPE,ISOLATION
+22,Machine Row,Machine Row,,,,,,,machine-row,machine-row,TYPE,STRENGTH
+22,Machine Row,Machine Row,,,,,,,machine-row,machine-row,PRIMARY_MUSCLE,BACK
+22,Machine Row,Machine Row,,,,,,,machine-row,machine-row,SECONDARY_MUSCLE,LATS
+22,Machine Row,Machine Row,,,,,,,machine-row,machine-row,SECONDARY_MUSCLE,BICEPS
+22,Machine Row,Machine Row,,,,,,,machine-row,machine-row,EQUIPMENT,MACHINE
+22,Machine Row,Machine Row,,,,,,,machine-row,machine-row,MECHANICS_TYPE,COMPOUND
+23,Hyperextension,Hyperextension,,,,,,,hyperextension,hyperextension,TYPE,STRENGTH
+23,Hyperextension,Hyperextension,,,,,,,hyperextension,hyperextension,PRIMARY_MUSCLE,BACK
+23,Hyperextension,Hyperextension,,,,,,,hyperextension,hyperextension,SECONDARY_MUSCLE,GLUTES
+23,Hyperextension,Hyperextension,,,,,,,hyperextension,hyperextension,SECONDARY_MUSCLE,HAMSTRINGS
+23,Hyperextension,Hyperextension,,,,,,,hyperextension,hyperextension,EQUIPMENT,BODY_ONLY
+23,Hyperextension,Hyperextension,,,,,,,hyperextension,hyperextension,EQUIPMENT,BENCH
+23,Hyperextension,Hyperextension,,,,,,,hyperextension,hyperextension,MECHANICS_TYPE,ISOLATION
+24,Overhead Press,Overhead Press,,,,,,,overhead-press,overhead-press,TYPE,STRENGTH
+24,Overhead Press,Overhead Press,,,,,,,overhead-press,overhead-press,PRIMARY_MUSCLE,SHOULDERS
+24,Overhead Press,Overhead Press,,,,,,,overhead-press,overhead-press,SECONDARY_MUSCLE,TRICEPS
+24,Overhead Press,Overhead Press,,,,,,,overhead-press,overhead-press,SECONDARY_MUSCLE,TRAPS
+24,Overhead Press,Overhead Press,,,,,,,overhead-press,overhead-press,EQUIPMENT,BARBELL
+24,Overhead Press,Overhead Press,,,,,,,overhead-press,overhead-press,MECHANICS_TYPE,COMPOUND
+25,Dumbbell Shoulder Press,Dumbbell Shoulder Press,,,,,,,dumbbell-shoulder-press,dumbbell-shoulder-press,TYPE,STRENGTH
+25,Dumbbell Shoulder Press,Dumbbell Shoulder Press,,,,,,,dumbbell-shoulder-press,dumbbell-shoulder-press,PRIMARY_MUSCLE,SHOULDERS
+25,Dumbbell Shoulder Press,Dumbbell Shoulder Press,,,,,,,dumbbell-shoulder-press,dumbbell-shoulder-press,SECONDARY_MUSCLE,TRICEPS
+25,Dumbbell Shoulder Press,Dumbbell Shoulder Press,,,,,,,dumbbell-shoulder-press,dumbbell-shoulder-press,EQUIPMENT,DUMBBELL
+25,Dumbbell Shoulder Press,Dumbbell Shoulder Press,,,,,,,dumbbell-shoulder-press,dumbbell-shoulder-press,MECHANICS_TYPE,COMPOUND
+26,Arnold Press,Arnold Press,,,,,,,arnold-press,arnold-press,TYPE,STRENGTH
+26,Arnold Press,Arnold Press,,,,,,,arnold-press,arnold-press,PRIMARY_MUSCLE,SHOULDERS
+26,Arnold Press,Arnold Press,,,,,,,arnold-press,arnold-press,SECONDARY_MUSCLE,TRICEPS
+26,Arnold Press,Arnold Press,,,,,,,arnold-press,arnold-press,EQUIPMENT,DUMBBELL
+26,Arnold Press,Arnold Press,,,,,,,arnold-press,arnold-press,MECHANICS_TYPE,COMPOUND
+27,Lateral Raise,Lateral Raise,,,,,,,lateral-raise,lateral-raise,TYPE,STRENGTH
+27,Lateral Raise,Lateral Raise,,,,,,,lateral-raise,lateral-raise,PRIMARY_MUSCLE,SHOULDERS
+27,Lateral Raise,Lateral Raise,,,,,,,lateral-raise,lateral-raise,EQUIPMENT,DUMBBELL
+27,Lateral Raise,Lateral Raise,,,,,,,lateral-raise,lateral-raise,MECHANICS_TYPE,ISOLATION
+28,Front Raise,Front Raise,,,,,,,front-raise,front-raise,TYPE,STRENGTH
+28,Front Raise,Front Raise,,,,,,,front-raise,front-raise,PRIMARY_MUSCLE,SHOULDERS
+28,Front Raise,Front Raise,,,,,,,front-raise,front-raise,EQUIPMENT,DUMBBELL
+28,Front Raise,Front Raise,,,,,,,front-raise,front-raise,MECHANICS_TYPE,ISOLATION
+29,Rear Delt Fly,Rear Delt Fly,,,,,,,rear-delt-fly,rear-delt-fly,TYPE,STRENGTH
+29,Rear Delt Fly,Rear Delt Fly,,,,,,,rear-delt-fly,rear-delt-fly,PRIMARY_MUSCLE,SHOULDERS
+29,Rear Delt Fly,Rear Delt Fly,,,,,,,rear-delt-fly,rear-delt-fly,SECONDARY_MUSCLE,BACK
+29,Rear Delt Fly,Rear Delt Fly,,,,,,,rear-delt-fly,rear-delt-fly,EQUIPMENT,DUMBBELL
+29,Rear Delt Fly,Rear Delt Fly,,,,,,,rear-delt-fly,rear-delt-fly,MECHANICS_TYPE,ISOLATION
+30,Upright Row,Upright Row,,,,,,,upright-row,upright-row,TYPE,STRENGTH
+30,Upright Row,Upright Row,,,,,,,upright-row,upright-row,PRIMARY_MUSCLE,SHOULDERS
+30,Upright Row,Upright Row,,,,,,,upright-row,upright-row,SECONDARY_MUSCLE,TRAPS
+30,Upright Row,Upright Row,,,,,,,upright-row,upright-row,EQUIPMENT,BARBELL
+30,Upright Row,Upright Row,,,,,,,upright-row,upright-row,MECHANICS_TYPE,COMPOUND
+31,Machine Shoulder Press,Machine Shoulder Press,,,,,,,machine-shoulder-press,machine-shoulder-press,TYPE,STRENGTH
+31,Machine Shoulder Press,Machine Shoulder Press,,,,,,,machine-shoulder-press,machine-shoulder-press,PRIMARY_MUSCLE,SHOULDERS
+31,Machine Shoulder Press,Machine Shoulder Press,,,,,,,machine-shoulder-press,machine-shoulder-press,SECONDARY_MUSCLE,TRICEPS
+31,Machine Shoulder Press,Machine Shoulder Press,,,,,,,machine-shoulder-press,machine-shoulder-press,EQUIPMENT,MACHINE
+31,Machine Shoulder Press,Machine Shoulder Press,,,,,,,machine-shoulder-press,machine-shoulder-press,MECHANICS_TYPE,COMPOUND
+32,Cable Lateral Raise,Cable Lateral Raise,,,,,,,cable-lateral-raise,cable-lateral-raise,TYPE,STRENGTH
+32,Cable Lateral Raise,Cable Lateral Raise,,,,,,,cable-lateral-raise,cable-lateral-raise,PRIMARY_MUSCLE,SHOULDERS
+32,Cable Lateral Raise,Cable Lateral Raise,,,,,,,cable-lateral-raise,cable-lateral-raise,EQUIPMENT,CABLE
+32,Cable Lateral Raise,Cable Lateral Raise,,,,,,,cable-lateral-raise,cable-lateral-raise,MECHANICS_TYPE,ISOLATION
+33,Face Pull (Shoulders),Face Pull (Shoulders),,,,,,,face-pull-shoulders,face-pull-shoulders,TYPE,STRENGTH
+33,Face Pull (Shoulders),Face Pull (Shoulders),,,,,,,face-pull-shoulders,face-pull-shoulders,PRIMARY_MUSCLE,SHOULDERS
+33,Face Pull (Shoulders),Face Pull (Shoulders),,,,,,,face-pull-shoulders,face-pull-shoulders,SECONDARY_MUSCLE,BACK
+33,Face Pull (Shoulders),Face Pull (Shoulders),,,,,,,face-pull-shoulders,face-pull-shoulders,EQUIPMENT,CABLE
+33,Face Pull (Shoulders),Face Pull (Shoulders),,,,,,,face-pull-shoulders,face-pull-shoulders,EQUIPMENT,ROPE
+33,Face Pull (Shoulders),Face Pull (Shoulders),,,,,,,face-pull-shoulders,face-pull-shoulders,MECHANICS_TYPE,ISOLATION
+34,Back Squat,Back Squat,,,,,,,back-squat,back-squat,TYPE,STRENGTH
+34,Back Squat,Back Squat,,,,,,,back-squat,back-squat,PRIMARY_MUSCLE,QUADRICEPS
+34,Back Squat,Back Squat,,,,,,,back-squat,back-squat,SECONDARY_MUSCLE,GLUTES
+34,Back Squat,Back Squat,,,,,,,back-squat,back-squat,SECONDARY_MUSCLE,HAMSTRINGS
+34,Back Squat,Back Squat,,,,,,,back-squat,back-squat,EQUIPMENT,BARBELL
+34,Back Squat,Back Squat,,,,,,,back-squat,back-squat,MECHANICS_TYPE,COMPOUND
+35,Front Squat,Front Squat,,,,,,,front-squat,front-squat,TYPE,STRENGTH
+35,Front Squat,Front Squat,,,,,,,front-squat,front-squat,PRIMARY_MUSCLE,QUADRICEPS
+35,Front Squat,Front Squat,,,,,,,front-squat,front-squat,SECONDARY_MUSCLE,GLUTES
+35,Front Squat,Front Squat,,,,,,,front-squat,front-squat,SECONDARY_MUSCLE,HAMSTRINGS
+35,Front Squat,Front Squat,,,,,,,front-squat,front-squat,EQUIPMENT,BARBELL
+35,Front Squat,Front Squat,,,,,,,front-squat,front-squat,MECHANICS_TYPE,COMPOUND
+36,Goblet Squat,Goblet Squat,,,,,,,goblet-squat,goblet-squat,TYPE,STRENGTH
+36,Goblet Squat,Goblet Squat,,,,,,,goblet-squat,goblet-squat,PRIMARY_MUSCLE,QUADRICEPS
+36,Goblet Squat,Goblet Squat,,,,,,,goblet-squat,goblet-squat,SECONDARY_MUSCLE,GLUTES
+36,Goblet Squat,Goblet Squat,,,,,,,goblet-squat,goblet-squat,EQUIPMENT,DUMBBELL
+36,Goblet Squat,Goblet Squat,,,,,,,goblet-squat,goblet-squat,MECHANICS_TYPE,COMPOUND
+37,Hack Squat (Machine),Hack Squat (Machine),,,,,,,hack-squat-machine,hack-squat-machine,TYPE,STRENGTH
+37,Hack Squat (Machine),Hack Squat (Machine),,,,,,,hack-squat-machine,hack-squat-machine,PRIMARY_MUSCLE,QUADRICEPS
+37,Hack Squat (Machine),Hack Squat (Machine),,,,,,,hack-squat-machine,hack-squat-machine,SECONDARY_MUSCLE,GLUTES
+37,Hack Squat (Machine),Hack Squat (Machine),,,,,,,hack-squat-machine,hack-squat-machine,EQUIPMENT,MACHINE
+37,Hack Squat (Machine),Hack Squat (Machine),,,,,,,hack-squat-machine,hack-squat-machine,MECHANICS_TYPE,COMPOUND
+38,Leg Press,Leg Press,,,,,,,leg-press,leg-press,TYPE,STRENGTH
+38,Leg Press,Leg Press,,,,,,,leg-press,leg-press,PRIMARY_MUSCLE,QUADRICEPS
+38,Leg Press,Leg Press,,,,,,,leg-press,leg-press,SECONDARY_MUSCLE,GLUTES
+38,Leg Press,Leg Press,,,,,,,leg-press,leg-press,SECONDARY_MUSCLE,HAMSTRINGS
+38,Leg Press,Leg Press,,,,,,,leg-press,leg-press,EQUIPMENT,MACHINE
+38,Leg Press,Leg Press,,,,,,,leg-press,leg-press,MECHANICS_TYPE,COMPOUND
+39,Walking Lunge,Walking Lunge,,,,,,,walking-lunge,walking-lunge,TYPE,STRENGTH
+39,Walking Lunge,Walking Lunge,,,,,,,walking-lunge,walking-lunge,PRIMARY_MUSCLE,QUADRICEPS
+39,Walking Lunge,Walking Lunge,,,,,,,walking-lunge,walking-lunge,SECONDARY_MUSCLE,GLUTES
+39,Walking Lunge,Walking Lunge,,,,,,,walking-lunge,walking-lunge,SECONDARY_MUSCLE,HAMSTRINGS
+39,Walking Lunge,Walking Lunge,,,,,,,walking-lunge,walking-lunge,EQUIPMENT,DUMBBELL
+39,Walking Lunge,Walking Lunge,,,,,,,walking-lunge,walking-lunge,MECHANICS_TYPE,COMPOUND
+40,Bulgarian Split Squat,Bulgarian Split Squat,,,,,,,bulgarian-split-squat,bulgarian-split-squat,TYPE,STRENGTH
+40,Bulgarian Split Squat,Bulgarian Split Squat,,,,,,,bulgarian-split-squat,bulgarian-split-squat,PRIMARY_MUSCLE,QUADRICEPS
+40,Bulgarian Split Squat,Bulgarian Split Squat,,,,,,,bulgarian-split-squat,bulgarian-split-squat,SECONDARY_MUSCLE,GLUTES
+40,Bulgarian Split Squat,Bulgarian Split Squat,,,,,,,bulgarian-split-squat,bulgarian-split-squat,EQUIPMENT,DUMBBELL
+40,Bulgarian Split Squat,Bulgarian Split Squat,,,,,,,bulgarian-split-squat,bulgarian-split-squat,EQUIPMENT,BENCH
+40,Bulgarian Split Squat,Bulgarian Split Squat,,,,,,,bulgarian-split-squat,bulgarian-split-squat,MECHANICS_TYPE,COMPOUND
+41,Step-Up,Step-Up,,,,,,,step-up,step-up,TYPE,STRENGTH
+41,Step-Up,Step-Up,,,,,,,step-up,step-up,PRIMARY_MUSCLE,QUADRICEPS
+41,Step-Up,Step-Up,,,,,,,step-up,step-up,SECONDARY_MUSCLE,GLUTES
+41,Step-Up,Step-Up,,,,,,,step-up,step-up,EQUIPMENT,DUMBBELL
+41,Step-Up,Step-Up,,,,,,,step-up,step-up,EQUIPMENT,BENCH
+41,Step-Up,Step-Up,,,,,,,step-up,step-up,MECHANICS_TYPE,COMPOUND
+42,Romanian Deadlift,Romanian Deadlift,,,,,,,romanian-deadlift,romanian-deadlift,TYPE,STRENGTH
+42,Romanian Deadlift,Romanian Deadlift,,,,,,,romanian-deadlift,romanian-deadlift,PRIMARY_MUSCLE,HAMSTRINGS
+42,Romanian Deadlift,Romanian Deadlift,,,,,,,romanian-deadlift,romanian-deadlift,SECONDARY_MUSCLE,GLUTES
+42,Romanian Deadlift,Romanian Deadlift,,,,,,,romanian-deadlift,romanian-deadlift,SECONDARY_MUSCLE,BACK
+42,Romanian Deadlift,Romanian Deadlift,,,,,,,romanian-deadlift,romanian-deadlift,EQUIPMENT,BARBELL
+42,Romanian Deadlift,Romanian Deadlift,,,,,,,romanian-deadlift,romanian-deadlift,MECHANICS_TYPE,COMPOUND
+43,Stiff-Leg Deadlift,Stiff-Leg Deadlift,,,,,,,stiff-leg-deadlift,stiff-leg-deadlift,TYPE,STRENGTH
+43,Stiff-Leg Deadlift,Stiff-Leg Deadlift,,,,,,,stiff-leg-deadlift,stiff-leg-deadlift,PRIMARY_MUSCLE,HAMSTRINGS
+43,Stiff-Leg Deadlift,Stiff-Leg Deadlift,,,,,,,stiff-leg-deadlift,stiff-leg-deadlift,SECONDARY_MUSCLE,GLUTES
+43,Stiff-Leg Deadlift,Stiff-Leg Deadlift,,,,,,,stiff-leg-deadlift,stiff-leg-deadlift,EQUIPMENT,BARBELL
+43,Stiff-Leg Deadlift,Stiff-Leg Deadlift,,,,,,,stiff-leg-deadlift,stiff-leg-deadlift,MECHANICS_TYPE,COMPOUND
+44,Good Morning,Good Morning,,,,,,,good-morning,good-morning,TYPE,STRENGTH
+44,Good Morning,Good Morning,,,,,,,good-morning,good-morning,PRIMARY_MUSCLE,HAMSTRINGS
+44,Good Morning,Good Morning,,,,,,,good-morning,good-morning,SECONDARY_MUSCLE,GLUTES
+44,Good Morning,Good Morning,,,,,,,good-morning,good-morning,SECONDARY_MUSCLE,BACK
+44,Good Morning,Good Morning,,,,,,,good-morning,good-morning,EQUIPMENT,BARBELL
+44,Good Morning,Good Morning,,,,,,,good-morning,good-morning,MECHANICS_TYPE,COMPOUND
+45,Hip Thrust,Hip Thrust,,,,,,,hip-thrust,hip-thrust,TYPE,STRENGTH
+45,Hip Thrust,Hip Thrust,,,,,,,hip-thrust,hip-thrust,PRIMARY_MUSCLE,GLUTES
+45,Hip Thrust,Hip Thrust,,,,,,,hip-thrust,hip-thrust,SECONDARY_MUSCLE,HAMSTRINGS
+45,Hip Thrust,Hip Thrust,,,,,,,hip-thrust,hip-thrust,SECONDARY_MUSCLE,QUADRICEPS
+45,Hip Thrust,Hip Thrust,,,,,,,hip-thrust,hip-thrust,EQUIPMENT,BARBELL
+45,Hip Thrust,Hip Thrust,,,,,,,hip-thrust,hip-thrust,EQUIPMENT,BENCH
+45,Hip Thrust,Hip Thrust,,,,,,,hip-thrust,hip-thrust,MECHANICS_TYPE,COMPOUND
+46,Glute Bridge,Glute Bridge,,,,,,,glute-bridge,glute-bridge,TYPE,STRENGTH
+46,Glute Bridge,Glute Bridge,,,,,,,glute-bridge,glute-bridge,PRIMARY_MUSCLE,GLUTES
+46,Glute Bridge,Glute Bridge,,,,,,,glute-bridge,glute-bridge,SECONDARY_MUSCLE,HAMSTRINGS
+46,Glute Bridge,Glute Bridge,,,,,,,glute-bridge,glute-bridge,EQUIPMENT,BODY_ONLY
+46,Glute Bridge,Glute Bridge,,,,,,,glute-bridge,glute-bridge,EQUIPMENT,BENCH
+46,Glute Bridge,Glute Bridge,,,,,,,glute-bridge,glute-bridge,MECHANICS_TYPE,COMPOUND
+47,Cable Glute Kickback,Cable Glute Kickback,,,,,,,cable-glute-kickback,cable-glute-kickback,TYPE,STRENGTH
+47,Cable Glute Kickback,Cable Glute Kickback,,,,,,,cable-glute-kickback,cable-glute-kickback,PRIMARY_MUSCLE,GLUTES
+47,Cable Glute Kickback,Cable Glute Kickback,,,,,,,cable-glute-kickback,cable-glute-kickback,SECONDARY_MUSCLE,HAMSTRINGS
+47,Cable Glute Kickback,Cable Glute Kickback,,,,,,,cable-glute-kickback,cable-glute-kickback,EQUIPMENT,CABLE
+47,Cable Glute Kickback,Cable Glute Kickback,,,,,,,cable-glute-kickback,cable-glute-kickback,MECHANICS_TYPE,ISOLATION
+48,Leg Curl (Machine),Leg Curl (Machine),,,,,,,leg-curl-machine,leg-curl-machine,TYPE,STRENGTH
+48,Leg Curl (Machine),Leg Curl (Machine),,,,,,,leg-curl-machine,leg-curl-machine,PRIMARY_MUSCLE,HAMSTRINGS
+48,Leg Curl (Machine),Leg Curl (Machine),,,,,,,leg-curl-machine,leg-curl-machine,EQUIPMENT,MACHINE
+48,Leg Curl (Machine),Leg Curl (Machine),,,,,,,leg-curl-machine,leg-curl-machine,MECHANICS_TYPE,ISOLATION
+49,Leg Extension (Machine),Leg Extension (Machine),,,,,,,leg-extension-machine,leg-extension-machine,TYPE,STRENGTH
+49,Leg Extension (Machine),Leg Extension (Machine),,,,,,,leg-extension-machine,leg-extension-machine,PRIMARY_MUSCLE,QUADRICEPS
+49,Leg Extension (Machine),Leg Extension (Machine),,,,,,,leg-extension-machine,leg-extension-machine,EQUIPMENT,MACHINE
+49,Leg Extension (Machine),Leg Extension (Machine),,,,,,,leg-extension-machine,leg-extension-machine,MECHANICS_TYPE,ISOLATION
+50,Calf Raise (Standing),Calf Raise (Standing),,,,,,,calf-raise-standing,calf-raise-standing,TYPE,STRENGTH
+50,Calf Raise (Standing),Calf Raise (Standing),,,,,,,calf-raise-standing,calf-raise-standing,PRIMARY_MUSCLE,CALVES
+50,Calf Raise (Standing),Calf Raise (Standing),,,,,,,calf-raise-standing,calf-raise-standing,EQUIPMENT,MACHINE
+50,Calf Raise (Standing),Calf Raise (Standing),,,,,,,calf-raise-standing,calf-raise-standing,MECHANICS_TYPE,ISOLATION
+51,Calf Raise (Seated),Calf Raise (Seated),,,,,,,calf-raise-seated,calf-raise-seated,TYPE,STRENGTH
+51,Calf Raise (Seated),Calf Raise (Seated),,,,,,,calf-raise-seated,calf-raise-seated,PRIMARY_MUSCLE,CALVES
+51,Calf Raise (Seated),Calf Raise (Seated),,,,,,,calf-raise-seated,calf-raise-seated,EQUIPMENT,MACHINE
+51,Calf Raise (Seated),Calf Raise (Seated),,,,,,,calf-raise-seated,calf-raise-seated,MECHANICS_TYPE,ISOLATION
+52,Smith Machine Squat,Smith Machine Squat,,,,,,,smith-machine-squat,smith-machine-squat,TYPE,STRENGTH
+52,Smith Machine Squat,Smith Machine Squat,,,,,,,smith-machine-squat,smith-machine-squat,PRIMARY_MUSCLE,QUADRICEPS
+52,Smith Machine Squat,Smith Machine Squat,,,,,,,smith-machine-squat,smith-machine-squat,SECONDARY_MUSCLE,GLUTES
+52,Smith Machine Squat,Smith Machine Squat,,,,,,,smith-machine-squat,smith-machine-squat,EQUIPMENT,SMITH_MACHINE
+52,Smith Machine Squat,Smith Machine Squat,,,,,,,smith-machine-squat,smith-machine-squat,MECHANICS_TYPE,COMPOUND
+53,Sissy Squat,Sissy Squat,,,,,,,sissy-squat,sissy-squat,TYPE,STRENGTH
+53,Sissy Squat,Sissy Squat,,,,,,,sissy-squat,sissy-squat,PRIMARY_MUSCLE,QUADRICEPS
+53,Sissy Squat,Sissy Squat,,,,,,,sissy-squat,sissy-squat,EQUIPMENT,OTHER
+53,Sissy Squat,Sissy Squat,,,,,,,sissy-squat,sissy-squat,MECHANICS_TYPE,ISOLATION
+54,Barbell Curl,Barbell Curl,,,,,,,barbell-curl,barbell-curl,TYPE,STRENGTH
+54,Barbell Curl,Barbell Curl,,,,,,,barbell-curl,barbell-curl,PRIMARY_MUSCLE,BICEPS
+54,Barbell Curl,Barbell Curl,,,,,,,barbell-curl,barbell-curl,SECONDARY_MUSCLE,FOREARMS
+54,Barbell Curl,Barbell Curl,,,,,,,barbell-curl,barbell-curl,EQUIPMENT,BARBELL
+54,Barbell Curl,Barbell Curl,,,,,,,barbell-curl,barbell-curl,MECHANICS_TYPE,ISOLATION
+55,EZ-Bar Curl,EZ-Bar Curl,,,,,,,ez-bar-curl,ez-bar-curl,TYPE,STRENGTH
+55,EZ-Bar Curl,EZ-Bar Curl,,,,,,,ez-bar-curl,ez-bar-curl,PRIMARY_MUSCLE,BICEPS
+55,EZ-Bar Curl,EZ-Bar Curl,,,,,,,ez-bar-curl,ez-bar-curl,SECONDARY_MUSCLE,FOREARMS
+55,EZ-Bar Curl,EZ-Bar Curl,,,,,,,ez-bar-curl,ez-bar-curl,EQUIPMENT,EZ_BAR
+55,EZ-Bar Curl,EZ-Bar Curl,,,,,,,ez-bar-curl,ez-bar-curl,MECHANICS_TYPE,ISOLATION
+56,Dumbbell Curl,Dumbbell Curl,,,,,,,dumbbell-curl,dumbbell-curl,TYPE,STRENGTH
+56,Dumbbell Curl,Dumbbell Curl,,,,,,,dumbbell-curl,dumbbell-curl,PRIMARY_MUSCLE,BICEPS
+56,Dumbbell Curl,Dumbbell Curl,,,,,,,dumbbell-curl,dumbbell-curl,SECONDARY_MUSCLE,FOREARMS
+56,Dumbbell Curl,Dumbbell Curl,,,,,,,dumbbell-curl,dumbbell-curl,EQUIPMENT,DUMBBELL
+56,Dumbbell Curl,Dumbbell Curl,,,,,,,dumbbell-curl,dumbbell-curl,MECHANICS_TYPE,ISOLATION
+57,Hammer Curl,Hammer Curl,,,,,,,hammer-curl,hammer-curl,TYPE,STRENGTH
+57,Hammer Curl,Hammer Curl,,,,,,,hammer-curl,hammer-curl,PRIMARY_MUSCLE,BICEPS
+57,Hammer Curl,Hammer Curl,,,,,,,hammer-curl,hammer-curl,SECONDARY_MUSCLE,FOREARMS
+57,Hammer Curl,Hammer Curl,,,,,,,hammer-curl,hammer-curl,EQUIPMENT,DUMBBELL
+57,Hammer Curl,Hammer Curl,,,,,,,hammer-curl,hammer-curl,MECHANICS_TYPE,ISOLATION
+58,Incline Dumbbell Curl,Incline Dumbbell Curl,,,,,,,incline-dumbbell-curl,incline-dumbbell-curl,TYPE,STRENGTH
+58,Incline Dumbbell Curl,Incline Dumbbell Curl,,,,,,,incline-dumbbell-curl,incline-dumbbell-curl,PRIMARY_MUSCLE,BICEPS
+58,Incline Dumbbell Curl,Incline Dumbbell Curl,,,,,,,incline-dumbbell-curl,incline-dumbbell-curl,SECONDARY_MUSCLE,FOREARMS
+58,Incline Dumbbell Curl,Incline Dumbbell Curl,,,,,,,incline-dumbbell-curl,incline-dumbbell-curl,EQUIPMENT,DUMBBELL
+58,Incline Dumbbell Curl,Incline Dumbbell Curl,,,,,,,incline-dumbbell-curl,incline-dumbbell-curl,EQUIPMENT,BENCH
+58,Incline Dumbbell Curl,Incline Dumbbell Curl,,,,,,,incline-dumbbell-curl,incline-dumbbell-curl,MECHANICS_TYPE,ISOLATION
+59,Preacher Curl,Preacher Curl,,,,,,,preacher-curl,preacher-curl,TYPE,STRENGTH
+59,Preacher Curl,Preacher Curl,,,,,,,preacher-curl,preacher-curl,PRIMARY_MUSCLE,BICEPS
+59,Preacher Curl,Preacher Curl,,,,,,,preacher-curl,preacher-curl,SECONDARY_MUSCLE,FOREARMS
+59,Preacher Curl,Preacher Curl,,,,,,,preacher-curl,preacher-curl,EQUIPMENT,MACHINE
+59,Preacher Curl,Preacher Curl,,,,,,,preacher-curl,preacher-curl,MECHANICS_TYPE,ISOLATION
+60,Cable Curl,Cable Curl,,,,,,,cable-curl,cable-curl,TYPE,STRENGTH
+60,Cable Curl,Cable Curl,,,,,,,cable-curl,cable-curl,PRIMARY_MUSCLE,BICEPS
+60,Cable Curl,Cable Curl,,,,,,,cable-curl,cable-curl,SECONDARY_MUSCLE,FOREARMS
+60,Cable Curl,Cable Curl,,,,,,,cable-curl,cable-curl,EQUIPMENT,CABLE
+60,Cable Curl,Cable Curl,,,,,,,cable-curl,cable-curl,MECHANICS_TYPE,ISOLATION
+61,Triceps Pushdown (Rope),Triceps Pushdown (Rope),,,,,,,triceps-pushdown-rope,triceps-pushdown-rope,TYPE,STRENGTH
+61,Triceps Pushdown (Rope),Triceps Pushdown (Rope),,,,,,,triceps-pushdown-rope,triceps-pushdown-rope,PRIMARY_MUSCLE,TRICEPS
+61,Triceps Pushdown (Rope),Triceps Pushdown (Rope),,,,,,,triceps-pushdown-rope,triceps-pushdown-rope,EQUIPMENT,CABLE
+61,Triceps Pushdown (Rope),Triceps Pushdown (Rope),,,,,,,triceps-pushdown-rope,triceps-pushdown-rope,EQUIPMENT,ROPE
+61,Triceps Pushdown (Rope),Triceps Pushdown (Rope),,,,,,,triceps-pushdown-rope,triceps-pushdown-rope,MECHANICS_TYPE,ISOLATION
+62,Overhead Triceps Extension,Overhead Triceps Extension,,,,,,,overhead-triceps-extension,overhead-triceps-extension,TYPE,STRENGTH
+62,Overhead Triceps Extension,Overhead Triceps Extension,,,,,,,overhead-triceps-extension,overhead-triceps-extension,PRIMARY_MUSCLE,TRICEPS
+62,Overhead Triceps Extension,Overhead Triceps Extension,,,,,,,overhead-triceps-extension,overhead-triceps-extension,EQUIPMENT,DUMBBELL
+62,Overhead Triceps Extension,Overhead Triceps Extension,,,,,,,overhead-triceps-extension,overhead-triceps-extension,MECHANICS_TYPE,ISOLATION
+63,Skullcrusher,Skullcrusher,,,,,,,skullcrusher,skullcrusher,TYPE,STRENGTH
+63,Skullcrusher,Skullcrusher,,,,,,,skullcrusher,skullcrusher,PRIMARY_MUSCLE,TRICEPS
+63,Skullcrusher,Skullcrusher,,,,,,,skullcrusher,skullcrusher,EQUIPMENT,EZ_BAR
+63,Skullcrusher,Skullcrusher,,,,,,,skullcrusher,skullcrusher,EQUIPMENT,BENCH
+63,Skullcrusher,Skullcrusher,,,,,,,skullcrusher,skullcrusher,MECHANICS_TYPE,ISOLATION
+64,Close-Grip Bench Press,Close-Grip Bench Press,,,,,,,close-grip-bench-press,close-grip-bench-press,TYPE,STRENGTH
+64,Close-Grip Bench Press,Close-Grip Bench Press,,,,,,,close-grip-bench-press,close-grip-bench-press,PRIMARY_MUSCLE,TRICEPS
+64,Close-Grip Bench Press,Close-Grip Bench Press,,,,,,,close-grip-bench-press,close-grip-bench-press,SECONDARY_MUSCLE,CHEST
+64,Close-Grip Bench Press,Close-Grip Bench Press,,,,,,,close-grip-bench-press,close-grip-bench-press,EQUIPMENT,BARBELL
+64,Close-Grip Bench Press,Close-Grip Bench Press,,,,,,,close-grip-bench-press,close-grip-bench-press,EQUIPMENT,BENCH
+64,Close-Grip Bench Press,Close-Grip Bench Press,,,,,,,close-grip-bench-press,close-grip-bench-press,MECHANICS_TYPE,COMPOUND
+65,Dips (Triceps),Dips (Triceps),,,,,,,dips-triceps,dips-triceps,TYPE,CALISTHENIC
+65,Dips (Triceps),Dips (Triceps),,,,,,,dips-triceps,dips-triceps,PRIMARY_MUSCLE,TRICEPS
+65,Dips (Triceps),Dips (Triceps),,,,,,,dips-triceps,dips-triceps,SECONDARY_MUSCLE,CHEST
+65,Dips (Triceps),Dips (Triceps),,,,,,,dips-triceps,dips-triceps,EQUIPMENT,BAR
+65,Dips (Triceps),Dips (Triceps),,,,,,,dips-triceps,dips-triceps,MECHANICS_TYPE,COMPOUND
+66,Plank,Plank,,,,,,,plank,plank,TYPE,CALISTHENIC
+66,Plank,Plank,,,,,,,plank,plank,PRIMARY_MUSCLE,ABDOMINALS
+66,Plank,Plank,,,,,,,plank,plank,SECONDARY_MUSCLE,OBLIQUES
+66,Plank,Plank,,,,,,,plank,plank,EQUIPMENT,BODY_ONLY
+66,Plank,Plank,,,,,,,plank,plank,MECHANICS_TYPE,ISOLATION
+67,Crunch,Crunch,,,,,,,crunch,crunch,TYPE,CALISTHENIC
+67,Crunch,Crunch,,,,,,,crunch,crunch,PRIMARY_MUSCLE,ABDOMINALS
+67,Crunch,Crunch,,,,,,,crunch,crunch,EQUIPMENT,BODY_ONLY
+67,Crunch,Crunch,,,,,,,crunch,crunch,MECHANICS_TYPE,ISOLATION
+68,Hanging Leg Raise,Hanging Leg Raise,,,,,,,hanging-leg-raise,hanging-leg-raise,TYPE,CALISTHENIC
+68,Hanging Leg Raise,Hanging Leg Raise,,,,,,,hanging-leg-raise,hanging-leg-raise,PRIMARY_MUSCLE,ABDOMINALS
+68,Hanging Leg Raise,Hanging Leg Raise,,,,,,,hanging-leg-raise,hanging-leg-raise,SECONDARY_MUSCLE,HIP_FLEXOR
+68,Hanging Leg Raise,Hanging Leg Raise,,,,,,,hanging-leg-raise,hanging-leg-raise,EQUIPMENT,PULLUP_BAR
+68,Hanging Leg Raise,Hanging Leg Raise,,,,,,,hanging-leg-raise,hanging-leg-raise,MECHANICS_TYPE,ISOLATION
+69,Cable Woodchop,Cable Woodchop,,,,,,,cable-woodchop,cable-woodchop,TYPE,STRENGTH
+69,Cable Woodchop,Cable Woodchop,,,,,,,cable-woodchop,cable-woodchop,PRIMARY_MUSCLE,OBLIQUES
+69,Cable Woodchop,Cable Woodchop,,,,,,,cable-woodchop,cable-woodchop,SECONDARY_MUSCLE,ABDOMINALS
+69,Cable Woodchop,Cable Woodchop,,,,,,,cable-woodchop,cable-woodchop,EQUIPMENT,CABLE
+69,Cable Woodchop,Cable Woodchop,,,,,,,cable-woodchop,cable-woodchop,MECHANICS_TYPE,ISOLATION
+70,Russian Twist (Med Ball),Russian Twist (Med Ball),,,,,,,russian-twist-med-ball,russian-twist-med-ball,TYPE,STRENGTH
+70,Russian Twist (Med Ball),Russian Twist (Med Ball),,,,,,,russian-twist-med-ball,russian-twist-med-ball,PRIMARY_MUSCLE,OBLIQUES
+70,Russian Twist (Med Ball),Russian Twist (Med Ball),,,,,,,russian-twist-med-ball,russian-twist-med-ball,SECONDARY_MUSCLE,ABDOMINALS
+70,Russian Twist (Med Ball),Russian Twist (Med Ball),,,,,,,russian-twist-med-ball,russian-twist-med-ball,EQUIPMENT,MEDICINE_BALL
+70,Russian Twist (Med Ball),Russian Twist (Med Ball),,,,,,,russian-twist-med-ball,russian-twist-med-ball,MECHANICS_TYPE,ISOLATION
+71,Ab Wheel Rollout,Ab Wheel Rollout,,,,,,,ab-wheel-rollout,ab-wheel-rollout,TYPE,STRENGTH
+71,Ab Wheel Rollout,Ab Wheel Rollout,,,,,,,ab-wheel-rollout,ab-wheel-rollout,PRIMARY_MUSCLE,ABDOMINALS
+71,Ab Wheel Rollout,Ab Wheel Rollout,,,,,,,ab-wheel-rollout,ab-wheel-rollout,SECONDARY_MUSCLE,OBLIQUES
+71,Ab Wheel Rollout,Ab Wheel Rollout,,,,,,,ab-wheel-rollout,ab-wheel-rollout,EQUIPMENT,OTHER
+71,Ab Wheel Rollout,Ab Wheel Rollout,,,,,,,ab-wheel-rollout,ab-wheel-rollout,MECHANICS_TYPE,COMPOUND
+72,Dead Bug,Dead Bug,,,,,,,dead-bug,dead-bug,TYPE,CALISTHENIC
+72,Dead Bug,Dead Bug,,,,,,,dead-bug,dead-bug,PRIMARY_MUSCLE,ABDOMINALS
+72,Dead Bug,Dead Bug,,,,,,,dead-bug,dead-bug,SECONDARY_MUSCLE,OBLIQUES
+72,Dead Bug,Dead Bug,,,,,,,dead-bug,dead-bug,EQUIPMENT,BODY_ONLY
+72,Dead Bug,Dead Bug,,,,,,,dead-bug,dead-bug,MECHANICS_TYPE,ISOLATION
+73,Pallof Press,Pallof Press,,,,,,,pallof-press,pallof-press,TYPE,STRENGTH
+73,Pallof Press,Pallof Press,,,,,,,pallof-press,pallof-press,PRIMARY_MUSCLE,OBLIQUES
+73,Pallof Press,Pallof Press,,,,,,,pallof-press,pallof-press,SECONDARY_MUSCLE,ABDOMINALS
+73,Pallof Press,Pallof Press,,,,,,,pallof-press,pallof-press,EQUIPMENT,CABLE
+73,Pallof Press,Pallof Press,,,,,,,pallof-press,pallof-press,MECHANICS_TYPE,ISOLATION
+74,Swiss Ball Crunch,Swiss Ball Crunch,,,,,,,swiss-ball-crunch,swiss-ball-crunch,TYPE,STRENGTH
+74,Swiss Ball Crunch,Swiss Ball Crunch,,,,,,,swiss-ball-crunch,swiss-ball-crunch,PRIMARY_MUSCLE,ABDOMINALS
+74,Swiss Ball Crunch,Swiss Ball Crunch,,,,,,,swiss-ball-crunch,swiss-ball-crunch,EQUIPMENT,SWISS_BALL
+74,Swiss Ball Crunch,Swiss Ball Crunch,,,,,,,swiss-ball-crunch,swiss-ball-crunch,MECHANICS_TYPE,ISOLATION
+75,Barbell Shrug,Barbell Shrug,,,,,,,barbell-shrug,barbell-shrug,TYPE,STRENGTH
+75,Barbell Shrug,Barbell Shrug,,,,,,,barbell-shrug,barbell-shrug,PRIMARY_MUSCLE,TRAPS
+75,Barbell Shrug,Barbell Shrug,,,,,,,barbell-shrug,barbell-shrug,SECONDARY_MUSCLE,SHOULDERS
+75,Barbell Shrug,Barbell Shrug,,,,,,,barbell-shrug,barbell-shrug,EQUIPMENT,BARBELL
+75,Barbell Shrug,Barbell Shrug,,,,,,,barbell-shrug,barbell-shrug,MECHANICS_TYPE,ISOLATION
+76,Dumbbell Shrug,Dumbbell Shrug,,,,,,,dumbbell-shrug,dumbbell-shrug,TYPE,STRENGTH
+76,Dumbbell Shrug,Dumbbell Shrug,,,,,,,dumbbell-shrug,dumbbell-shrug,PRIMARY_MUSCLE,TRAPS
+76,Dumbbell Shrug,Dumbbell Shrug,,,,,,,dumbbell-shrug,dumbbell-shrug,SECONDARY_MUSCLE,SHOULDERS
+76,Dumbbell Shrug,Dumbbell Shrug,,,,,,,dumbbell-shrug,dumbbell-shrug,EQUIPMENT,DUMBBELL
+76,Dumbbell Shrug,Dumbbell Shrug,,,,,,,dumbbell-shrug,dumbbell-shrug,MECHANICS_TYPE,ISOLATION
+77,Farmer's Walk,Farmer's Walk,,,,,,,farmers-walk,farmers-walk,TYPE,STRENGTH
+77,Farmer's Walk,Farmer's Walk,,,,,,,farmers-walk,farmers-walk,PRIMARY_MUSCLE,FOREARMS
+77,Farmer's Walk,Farmer's Walk,,,,,,,farmers-walk,farmers-walk,SECONDARY_MUSCLE,TRAPS
+77,Farmer's Walk,Farmer's Walk,,,,,,,farmers-walk,farmers-walk,EQUIPMENT,DUMBBELL
+77,Farmer's Walk,Farmer's Walk,,,,,,,farmers-walk,farmers-walk,MECHANICS_TYPE,COMPOUND
+78,Power Clean,Power Clean,,,,,,,power-clean,power-clean,TYPE,WEIGHTLIFTING
+78,Power Clean,Power Clean,,,,,,,power-clean,power-clean,PRIMARY_MUSCLE,FULL_BODY
+78,Power Clean,Power Clean,,,,,,,power-clean,power-clean,SECONDARY_MUSCLE,HAMSTRINGS
+78,Power Clean,Power Clean,,,,,,,power-clean,power-clean,SECONDARY_MUSCLE,BACK
+78,Power Clean,Power Clean,,,,,,,power-clean,power-clean,SECONDARY_MUSCLE,SHOULDERS
+78,Power Clean,Power Clean,,,,,,,power-clean,power-clean,EQUIPMENT,BARBELL
+78,Power Clean,Power Clean,,,,,,,power-clean,power-clean,MECHANICS_TYPE,COMPOUND
+79,Clean and Jerk,Clean and Jerk,,,,,,,clean-and-jerk,clean-and-jerk,TYPE,WEIGHTLIFTING
+79,Clean and Jerk,Clean and Jerk,,,,,,,clean-and-jerk,clean-and-jerk,PRIMARY_MUSCLE,FULL_BODY
+79,Clean and Jerk,Clean and Jerk,,,,,,,clean-and-jerk,clean-and-jerk,SECONDARY_MUSCLE,HAMSTRINGS
+79,Clean and Jerk,Clean and Jerk,,,,,,,clean-and-jerk,clean-and-jerk,SECONDARY_MUSCLE,BACK
+79,Clean and Jerk,Clean and Jerk,,,,,,,clean-and-jerk,clean-and-jerk,SECONDARY_MUSCLE,SHOULDERS
+79,Clean and Jerk,Clean and Jerk,,,,,,,clean-and-jerk,clean-and-jerk,EQUIPMENT,BARBELL
+79,Clean and Jerk,Clean and Jerk,,,,,,,clean-and-jerk,clean-and-jerk,MECHANICS_TYPE,COMPOUND
+80,Snatch,Snatch,,,,,,,snatch,snatch,TYPE,WEIGHTLIFTING
+80,Snatch,Snatch,,,,,,,snatch,snatch,PRIMARY_MUSCLE,FULL_BODY
+80,Snatch,Snatch,,,,,,,snatch,snatch,SECONDARY_MUSCLE,HAMSTRINGS
+80,Snatch,Snatch,,,,,,,snatch,snatch,SECONDARY_MUSCLE,BACK
+80,Snatch,Snatch,,,,,,,snatch,snatch,SECONDARY_MUSCLE,SHOULDERS
+80,Snatch,Snatch,,,,,,,snatch,snatch,EQUIPMENT,BARBELL
+80,Snatch,Snatch,,,,,,,snatch,snatch,MECHANICS_TYPE,COMPOUND
+81,Kettlebell Swing,Kettlebell Swing,,,,,,,kettlebell-swing,kettlebell-swing,TYPE,STRENGTH
+81,Kettlebell Swing,Kettlebell Swing,,,,,,,kettlebell-swing,kettlebell-swing,PRIMARY_MUSCLE,GLUTES
+81,Kettlebell Swing,Kettlebell Swing,,,,,,,kettlebell-swing,kettlebell-swing,SECONDARY_MUSCLE,HAMSTRINGS
+81,Kettlebell Swing,Kettlebell Swing,,,,,,,kettlebell-swing,kettlebell-swing,SECONDARY_MUSCLE,BACK
+81,Kettlebell Swing,Kettlebell Swing,,,,,,,kettlebell-swing,kettlebell-swing,EQUIPMENT,KETTLEBELLS
+81,Kettlebell Swing,Kettlebell Swing,,,,,,,kettlebell-swing,kettlebell-swing,MECHANICS_TYPE,COMPOUND
+82,Kettlebell Goblet Clean,Kettlebell Goblet Clean,,,,,,,kettlebell-goblet-clean,kettlebell-goblet-clean,TYPE,STRENGTH
+82,Kettlebell Goblet Clean,Kettlebell Goblet Clean,,,,,,,kettlebell-goblet-clean,kettlebell-goblet-clean,PRIMARY_MUSCLE,FULL_BODY
+82,Kettlebell Goblet Clean,Kettlebell Goblet Clean,,,,,,,kettlebell-goblet-clean,kettlebell-goblet-clean,SECONDARY_MUSCLE,GLUTES
+82,Kettlebell Goblet Clean,Kettlebell Goblet Clean,,,,,,,kettlebell-goblet-clean,kettlebell-goblet-clean,SECONDARY_MUSCLE,HAMSTRINGS
+82,Kettlebell Goblet Clean,Kettlebell Goblet Clean,,,,,,,kettlebell-goblet-clean,kettlebell-goblet-clean,EQUIPMENT,KETTLEBELLS
+82,Kettlebell Goblet Clean,Kettlebell Goblet Clean,,,,,,,kettlebell-goblet-clean,kettlebell-goblet-clean,MECHANICS_TYPE,COMPOUND
+83,TRX Row,TRX Row,,,,,,,trx-row,trx-row,TYPE,CALISTHENIC
+83,TRX Row,TRX Row,,,,,,,trx-row,trx-row,PRIMARY_MUSCLE,BACK
+83,TRX Row,TRX Row,,,,,,,trx-row,trx-row,SECONDARY_MUSCLE,BICEPS
+83,TRX Row,TRX Row,,,,,,,trx-row,trx-row,EQUIPMENT,TRX
+83,TRX Row,TRX Row,,,,,,,trx-row,trx-row,MECHANICS_TYPE,COMPOUND
+84,TRX Chest Press,TRX Chest Press,,,,,,,trx-chest-press,trx-chest-press,TYPE,CALISTHENIC
+84,TRX Chest Press,TRX Chest Press,,,,,,,trx-chest-press,trx-chest-press,PRIMARY_MUSCLE,CHEST
+84,TRX Chest Press,TRX Chest Press,,,,,,,trx-chest-press,trx-chest-press,SECONDARY_MUSCLE,TRICEPS
+84,TRX Chest Press,TRX Chest Press,,,,,,,trx-chest-press,trx-chest-press,SECONDARY_MUSCLE,SHOULDERS
+84,TRX Chest Press,TRX Chest Press,,,,,,,trx-chest-press,trx-chest-press,EQUIPMENT,TRX
+84,TRX Chest Press,TRX Chest Press,,,,,,,trx-chest-press,trx-chest-press,MECHANICS_TYPE,COMPOUND
+85,Band Pull-Apart,Band Pull-Apart,,,,,,,band-pull-apart,band-pull-apart,TYPE,STRENGTH
+85,Band Pull-Apart,Band Pull-Apart,,,,,,,band-pull-apart,band-pull-apart,PRIMARY_MUSCLE,BACK
+85,Band Pull-Apart,Band Pull-Apart,,,,,,,band-pull-apart,band-pull-apart,SECONDARY_MUSCLE,SHOULDERS
+85,Band Pull-Apart,Band Pull-Apart,,,,,,,band-pull-apart,band-pull-apart,EQUIPMENT,BANDS
+85,Band Pull-Apart,Band Pull-Apart,,,,,,,band-pull-apart,band-pull-apart,MECHANICS_TYPE,ISOLATION
+86,Hamstring Stretch,Hamstring Stretch,,,,,,,hamstring-stretch,hamstring-stretch,TYPE,STRETCHING
+86,Hamstring Stretch,Hamstring Stretch,,,,,,,hamstring-stretch,hamstring-stretch,PRIMARY_MUSCLE,HAMSTRINGS
+86,Hamstring Stretch,Hamstring Stretch,,,,,,,hamstring-stretch,hamstring-stretch,EQUIPMENT,BODY_ONLY
+86,Hamstring Stretch,Hamstring Stretch,,,,,,,hamstring-stretch,hamstring-stretch,MECHANICS_TYPE,ISOLATION
+87,Hip Flexor Stretch,Hip Flexor Stretch,,,,,,,hip-flexor-stretch,hip-flexor-stretch,TYPE,STRETCHING
+87,Hip Flexor Stretch,Hip Flexor Stretch,,,,,,,hip-flexor-stretch,hip-flexor-stretch,PRIMARY_MUSCLE,HIP_FLEXOR
+87,Hip Flexor Stretch,Hip Flexor Stretch,,,,,,,hip-flexor-stretch,hip-flexor-stretch,EQUIPMENT,BODY_ONLY
+87,Hip Flexor Stretch,Hip Flexor Stretch,,,,,,,hip-flexor-stretch,hip-flexor-stretch,MECHANICS_TYPE,ISOLATION
+88,Calf Stretch,Calf Stretch,,,,,,,calf-stretch,calf-stretch,TYPE,STRETCHING
+88,Calf Stretch,Calf Stretch,,,,,,,calf-stretch,calf-stretch,PRIMARY_MUSCLE,CALVES
+88,Calf Stretch,Calf Stretch,,,,,,,calf-stretch,calf-stretch,EQUIPMENT,BODY_ONLY
+88,Calf Stretch,Calf Stretch,,,,,,,calf-stretch,calf-stretch,MECHANICS_TYPE,ISOLATION
+89,Shoulder Dislocates (Band),Shoulder Dislocates (Band),,,,,,,shoulder-dislocates-band,shoulder-dislocates-band,TYPE,STRETCHING
+89,Shoulder Dislocates (Band),Shoulder Dislocates (Band),,,,,,,shoulder-dislocates-band,shoulder-dislocates-band,PRIMARY_MUSCLE,SHOULDERS
+89,Shoulder Dislocates (Band),Shoulder Dislocates (Band),,,,,,,shoulder-dislocates-band,shoulder-dislocates-band,SECONDARY_MUSCLE,TRAPS
+89,Shoulder Dislocates (Band),Shoulder Dislocates (Band),,,,,,,shoulder-dislocates-band,shoulder-dislocates-band,EQUIPMENT,BANDS
+89,Shoulder Dislocates (Band),Shoulder Dislocates (Band),,,,,,,shoulder-dislocates-band,shoulder-dislocates-band,MECHANICS_TYPE,ISOLATION
+90,Burpee,Burpee,,,,,,,burpee,burpee,TYPE,PLYOMETRICS
+90,Burpee,Burpee,,,,,,,burpee,burpee,PRIMARY_MUSCLE,FULL_BODY
+90,Burpee,Burpee,,,,,,,burpee,burpee,SECONDARY_MUSCLE,ABDOMINALS
+90,Burpee,Burpee,,,,,,,burpee,burpee,SECONDARY_MUSCLE,QUADRICEPS
+90,Burpee,Burpee,,,,,,,burpee,burpee,EQUIPMENT,BODY_ONLY
+90,Burpee,Burpee,,,,,,,burpee,burpee,MECHANICS_TYPE,COMPOUND
+91,Box Jump,Box Jump,,,,,,,box-jump,box-jump,TYPE,PLYOMETRICS
+91,Box Jump,Box Jump,,,,,,,box-jump,box-jump,PRIMARY_MUSCLE,FULL_BODY
+91,Box Jump,Box Jump,,,,,,,box-jump,box-jump,SECONDARY_MUSCLE,QUADRICEPS
+91,Box Jump,Box Jump,,,,,,,box-jump,box-jump,SECONDARY_MUSCLE,GLUTES
+91,Box Jump,Box Jump,,,,,,,box-jump,box-jump,EQUIPMENT,BOX
+91,Box Jump,Box Jump,,,,,,,box-jump,box-jump,MECHANICS_TYPE,COMPOUND
+92,Jump Rope,Jump Rope,,,,,,,jump-rope,jump-rope,TYPE,CARDIO
+92,Jump Rope,Jump Rope,,,,,,,jump-rope,jump-rope,PRIMARY_MUSCLE,FULL_BODY
+92,Jump Rope,Jump Rope,,,,,,,jump-rope,jump-rope,SECONDARY_MUSCLE,CALVES
+92,Jump Rope,Jump Rope,,,,,,,jump-rope,jump-rope,EQUIPMENT,ROPE
+92,Jump Rope,Jump Rope,,,,,,,jump-rope,jump-rope,MECHANICS_TYPE,COMPOUND
+93,Mountain Climbers,Mountain Climbers,,,,,,,mountain-climbers,mountain-climbers,TYPE,CARDIO
+93,Mountain Climbers,Mountain Climbers,,,,,,,mountain-climbers,mountain-climbers,PRIMARY_MUSCLE,ABDOMINALS
+93,Mountain Climbers,Mountain Climbers,,,,,,,mountain-climbers,mountain-climbers,SECONDARY_MUSCLE,OBLIQUES
+93,Mountain Climbers,Mountain Climbers,,,,,,,mountain-climbers,mountain-climbers,SECONDARY_MUSCLE,QUADRICEPS
+93,Mountain Climbers,Mountain Climbers,,,,,,,mountain-climbers,mountain-climbers,EQUIPMENT,BODY_ONLY
+93,Mountain Climbers,Mountain Climbers,,,,,,,mountain-climbers,mountain-climbers,MECHANICS_TYPE,COMPOUND
+94,Battle Rope Waves,Battle Rope Waves,,,,,,,battle-rope-waves,battle-rope-waves,TYPE,CARDIO
+94,Battle Rope Waves,Battle Rope Waves,,,,,,,battle-rope-waves,battle-rope-waves,PRIMARY_MUSCLE,SHOULDERS
+94,Battle Rope Waves,Battle Rope Waves,,,,,,,battle-rope-waves,battle-rope-waves,SECONDARY_MUSCLE,FOREARMS
+94,Battle Rope Waves,Battle Rope Waves,,,,,,,battle-rope-waves,battle-rope-waves,SECONDARY_MUSCLE,BACK
+94,Battle Rope Waves,Battle Rope Waves,,,,,,,battle-rope-waves,battle-rope-waves,EQUIPMENT,ROPE
+94,Battle Rope Waves,Battle Rope Waves,,,,,,,battle-rope-waves,battle-rope-waves,MECHANICS_TYPE,COMPOUND
+95,Bench Hop Overs,Bench Hop Overs,,,,,,,bench-hop-overs,bench-hop-overs,TYPE,PLYOMETRICS
+95,Bench Hop Overs,Bench Hop Overs,,,,,,,bench-hop-overs,bench-hop-overs,PRIMARY_MUSCLE,FULL_BODY
+95,Bench Hop Overs,Bench Hop Overs,,,,,,,bench-hop-overs,bench-hop-overs,SECONDARY_MUSCLE,CALVES
+95,Bench Hop Overs,Bench Hop Overs,,,,,,,bench-hop-overs,bench-hop-overs,SECONDARY_MUSCLE,QUADRICEPS
+95,Bench Hop Overs,Bench Hop Overs,,,,,,,bench-hop-overs,bench-hop-overs,EQUIPMENT,BENCH
+95,Bench Hop Overs,Bench Hop Overs,,,,,,,bench-hop-overs,bench-hop-overs,MECHANICS_TYPE,COMPOUND
